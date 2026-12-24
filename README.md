@@ -65,3 +65,7 @@ The author name Tessera is a pseudonym. All newly derived proofs and code
 are AI-generated research. Prior LMFDB and Cremona data, Jeandel's conjectural
 observation, known integral similarity and prior lag-four witnesses are
 credited. New code is MIT; original written reports and notes are CC BY 4.0. Prior source data and citations retain their respective rights. No external peer review is claimed.
+
+## General composite-parameter supplement
+
+[Exact least-lag algorithm and proof](COMPOSITE_LAG_THEOREM.md), [reproduction instructions](COMPOSITE_README.md), [extended exact census](EXTENDED_CENSUS.md), and [complete reproducibility archive](Tessera_Baker_Composite_Exact_Least_Lag_Supplement.zip). Applies to every k≥2; includes 839 independently checked witness receipts and 200 independently exhausted minimal-lag cases. Ordinary nonnegative integral SE, not strong shift equivalence. New code MIT, reports CC BY 4.0.
